@@ -1,0 +1,35 @@
+{
+  "last_updated": "Updated: 25 Dec 2026",
+  "cards": [
+    {
+      "name": "Overwatch Gift Card",
+      "value": "₹450",
+      "time": "Instant",
+      "min_qty": 2
+    },
+    {
+      "name": "PlayStation Gift Card",
+      "value": "₹850",
+      "time": "Instant",
+      "min_qty": 1
+    },
+    {
+      "name": "Roblox Gift Card",
+      "value": "₹700",
+      "time": "5-15 min",
+      "min_qty": 3
+    },
+    {
+      "name": "League of Legends Gift Card",
+      "value": "₹600",
+      "time": "10-30 min",
+      "min_qty": 1
+    },
+    {
+      "name": "Amazon Gift Card",
+      "value": "₹900",
+      "time": "Instant",
+      "min_qty": 2
+    }
+  ]
+}
